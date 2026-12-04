@@ -18,6 +18,7 @@ His scholarly contributions include a book chapter, a pending patent, and more t
 
 ## News
 
+- **November 2026:** Our "CircuitFormer: A Circuit Language Model for Analog Topology Design" paper got accepted as a full paper at [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/) Main track!
 - **November 2026:** Our Secondary Asset Identification paper got accepted as a regular paper at [DATE 2027](https://www.date-conference.com/)!
 - **November 2026:** Serving as a TPC member of [HOST 2027](https://host.conferences.computer.org/2027/).
 - **October 2026:** Our edited Book on [LLM for SoC Design and Security](https://link.springer.com/book/10.1007/978-3-032-34116-7) got published. 
